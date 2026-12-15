@@ -34,7 +34,7 @@ v4.0.3
     </extension>
 </addon>
 
-<addon id="repository.galexioum" name="Galexioum Repository" version="4.3" provider-name="Galexioum">
+<addon id="repository.galexioum" name="Galexioum Repository" version="4.3.1" provider-name="Galexioum">
     <extension point="xbmc.addon.repository">
         <dir>
             <info compressed="false">https://galexias.github.io/galexioum/addons.xml</info>
