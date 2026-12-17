@@ -33,11 +33,11 @@ v4.1
     </extension>
 </addon>
 
-<addon id="repository.galexioum" name="Galexioum Repository" version="4.5" provider-name="Galexioum">
+<addon id="repository.galexioum" name="Galexioum Repository" version="4.6" provider-name="Galexioum">
     <extension point="xbmc.addon.repository">
         <dir>
-            <info compressed="false">https://galexias.github.io/galexioum/addons.xml</info>
-            <checksum>https://galexias.github.io/galexioum/addons.xml.md5</checksum>
+            <info compressed="false">https://raw.githubusercontent.com/galexias/galexioum/main/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/galexias/galexioum/main/addons.xml.md5</checksum>
             <datadir zip="true">https://galexias.github.io/galexioum/packages/</datadir>
         </dir>
     </extension>
