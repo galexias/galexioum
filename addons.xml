@@ -52,4 +52,26 @@ v4.1
         </assets>
     </extension>
 </addon>
+<addon id="service.forceupdate" version="1.0.0" name="Force Update Addons" provider-name="Galexioum">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.service" library="default.py" startup="startup"/>
+    <extension point="kodi.addon.metadata">
+        <summary lang="en">Force Update all Addons</summary>
+        <description lang="en">Automatically forces an update of all installed Kodi addons.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+            <screenshot>screenshot-01.png</screenshot>
+			<screenshot>screenshot-02.png</screenshot>
+        </assets>
+		<news>
+		[v1.0.0]:
+  * Auto update addons (by Galexioum)
+  
+        </news>
+    </extension>
+</addon>
 </addons>
