@@ -52,7 +52,7 @@ v4.1
         </assets>
     </extension>
 </addon>
-<addon id="service.forceupdate" version="1.0.1" name="Force Update Addons" provider-name="Galexioum">
+<addon id="service.forceupdate" version="1.0.2" name="Force Update Addons" provider-name="Galexioum">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
     </requires>
@@ -74,7 +74,7 @@ v4.1
         </news>
     </extension>
 </addon>
-<addon id="script.galexioum.updater" name="Galexioum Updater" version="1.2.0" provider-name="Galexioum">
+<addon id="script.galexioum.updater" name="Galexioum Updater" version="1.2.1" provider-name="Galexioum">
   <requires><import addon="xbmc.python" version="3.0.0"/></requires>
   <extension point="xbmc.service" library="service.py"/>
   <extension point="kodi.addon.metadata">
