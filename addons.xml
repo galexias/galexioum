@@ -74,16 +74,16 @@ v4.1
         </news>
     </extension>
 </addon>
-<addon id="script.galexioum.updater" name="Galexioum Updater" version="1.1.1" provider-name="Galexioum">
+<addon id="script.galexioum.updater" name="Galexioum Updater" version="1.2.0" provider-name="Galexioum">
   <requires><import addon="xbmc.python" version="3.0.0"/></requires>
-  <extension point="xbmc.python.script" library="default.py"><provides>executable</provides></extension>
   <extension point="xbmc.service" library="service.py"/>
-  <extension point="xbmc.addon.metadata">
+  <extension point="kodi.addon.metadata">
     <summary lang="el_GR">Διορθώσεις και επαναφορά πρόσθετων</summary>
     <summary lang="en_GB">Verified local add-on fixes and rollback</summary>
-    <description lang="el_GR">Ελέγχει τα τοπικά αρχεία με SHA-256. Η αυτόματη εφαρμογή είναι προαιρετική. Οι κανόνες διανέμονται μαζί με το πρόσθετο.</description>
-    <description lang="en_GB">Applies bundled fixes to exact matching files only. Automatic repair is opt-in.</description>
+    <description lang="el_GR">Ελέγχει τα τοπικά αρχεία με SHA-256. Η αυτόματη εφαρμογή είναι προαιρετική. Ανοίξτε τη Διαχείριση διορθώσεων από τις ρυθμίσεις για έλεγχο υπογεγραμμένων ZIP από το GitHub και επαναφορά.</description>
+    <description lang="en_GB">Applies signed GitHub fixes to exact matching files only. Automatic repair is opt-in.</description>
     <platform>all</platform>
+    <assets><icon>icon.png</icon></assets>
   </extension>
 </addon>
 </addons>
