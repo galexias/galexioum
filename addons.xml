@@ -52,7 +52,7 @@ v4.1
         </assets>
     </extension>
 </addon>
-<addon id="service.forceupdate" version="1.0.0" name="Force Update Addons" provider-name="Galexioum">
+<addon id="service.forceupdate" version="1.0.1" name="Force Update Addons" provider-name="Galexioum">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
     </requires>
