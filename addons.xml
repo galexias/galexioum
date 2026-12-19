@@ -74,7 +74,7 @@ v4.1
         </news>
     </extension>
 </addon>
-<addon id="script.galexioum.updater" name="Galexioum Updater" version="1.1.0" provider-name="Galexioum">
+<addon id="script.galexioum.updater" name="Galexioum Updater" version="1.1.1" provider-name="Galexioum">
   <requires><import addon="xbmc.python" version="3.0.0"/></requires>
   <extension point="xbmc.python.script" library="default.py"><provides>executable</provides></extension>
   <extension point="xbmc.service" library="service.py"/>
